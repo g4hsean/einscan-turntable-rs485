@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#1f2328" role="img" aria-label="Wiring: PC to USB-RS485 adapter to turntable, with a separate fused 12 volt supply">
+<title>Wiring: PC to USB-RS485 adapter to turntable, with a separate fused 12 volt supply</title>
+<rect width="940" height="500" fill="#fff"/>
+<rect x="20" y="40" width="130" height="250" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="85.0" y="68" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">PC</text>
+<rect x="230" y="40" width="220" height="250" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="340.0" y="68" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">USB-RS485 adapter</text>
+<text x="340.0" y="89" text-anchor="middle" font-size="14" fill="#57606a">DSD TECH SH-U11</text>
+<rect x="700" y="40" width="220" height="390" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="810.0" y="68" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">Turntable</text>
+<text x="810.0" y="89" text-anchor="middle" font-size="14" fill="#57606a">plug on the cable</text>
+<path d="M150 165H230" stroke="#57606a" stroke-width="8"/>
+<text x="190" y="150" text-anchor="middle" font-size="14" fill="#1f2328">USB</text>
+<text x="436" y="125" text-anchor="end" font-size="16" font-weight="600" fill="#1f2328">1  A+</text>
+<circle cx="450" cy="120" r="6" fill="#1a7f37"/>
+<text x="436" y="165" text-anchor="end" font-size="16" font-weight="600" fill="#1f2328">2  B-</text>
+<circle cx="450" cy="160" r="6" fill="#1a7f37"/>
+<text x="436" y="205" text-anchor="end" font-size="16" fill="#1f2328">3, 4  empty</text>
+<text x="436" y="245" text-anchor="end" font-size="16" font-weight="600" fill="#1f2328">5  GND</text>
+<circle cx="450" cy="240" r="6" fill="#1a7f37"/>
+<circle cx="700" cy="120" r="6" fill="#e0a526" stroke="#7a5200"/>
+<text x="716" y="125" text-anchor="start" font-size="16" font-weight="600" fill="#1f2328">A (pin 3)</text>
+<circle cx="700" cy="160" r="6" fill="#e0a526" stroke="#7a5200"/>
+<text x="716" y="165" text-anchor="start" font-size="16" font-weight="600" fill="#1f2328">B (pin 2)</text>
+<circle cx="700" cy="240" r="6" fill="#e0a526" stroke="#7a5200"/>
+<text x="716" y="245" text-anchor="start" font-size="16" font-weight="600" fill="#1f2328">GND (pin 4)</text>
+<circle cx="700" cy="380" r="6" fill="#e0a526" stroke="#7a5200"/>
+<text x="716" y="385" text-anchor="start" font-size="16" font-weight="600" fill="#1f2328">12 V (pin 1)</text>
+<rect x="230" y="340" width="220" height="90" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="340.0" y="368" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">12 V DC supply</text>
+<text x="340.0" y="389" text-anchor="middle" font-size="14" fill="#57606a">scanner's own: 3.33 A</text>
+<text x="436" y="417" text-anchor="end" font-size="16" fill="#1f2328"></text>
+<path d="M456 120H694" stroke="#15803d" stroke-width="4" fill="none"/>
+<path d="M456 160H694" stroke="#57606a" stroke-width="7" fill="none"/>
+<path d="M456 160H694" stroke="#ffffff" stroke-width="4" fill="none"/>
+<path d="M456 240H694" stroke="#1f2328" stroke-width="4" fill="none"/>
+<path d="M520 240V360H450" stroke="#1f2328" stroke-width="4" fill="none"/>
+<circle cx="520" cy="240" r="6" fill="#1f2328"/>
+<path d="M450 380H560" stroke="#d92d20" stroke-width="4" fill="none"/>
+<path d="M620 380H694" stroke="#d92d20" stroke-width="4" fill="none"/>
+<rect x="560" y="368" width="60" height="24" rx="4" fill="#fff" stroke="#d92d20" stroke-width="2"/>
+<text x="590" y="385" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2328">2 A</text>
+<text x="590" y="412" text-anchor="middle" font-size="14" fill="#1f2328">fuse</text>
+<text x="575" y="110" text-anchor="middle" font-size="14" fill="#1f2328">green</text>
+<text x="575" y="150" text-anchor="middle" font-size="14" fill="#1f2328">white</text>
+<text x="610" y="230" text-anchor="middle" font-size="14" fill="#1f2328">black</text>
+<text x="660" y="370" text-anchor="middle" font-size="14" fill="#1f2328">red</text>
+<text x="462" y="352" text-anchor="start" font-size="18" font-weight="600" fill="#1f2328">-</text>
+<text x="462" y="400" text-anchor="start" font-size="18" font-weight="600" fill="#1f2328">+</text>
+<text x="470" y="475" text-anchor="middle" font-size="15" font-weight="600" fill="#d92d20">The red 12 V wire never touches the adapter or the PC. Leave the cable shield unconnected and taped.</text>
+
+</svg>

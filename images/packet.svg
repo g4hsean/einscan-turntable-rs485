@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 155" width="930" height="155" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#1f2328" role="img" aria-label="Layout of a 16-byte command packet">
+<title>Layout of a 16-byte command packet</title>
+<rect width="930" height="155" fill="#fff"/>
+<text x="20" y="30" text-anchor="start" font-size="16" font-weight="600" fill="#1f2328">Every command is 16 bytes</text>
+<rect x="20" y="65" width="76" height="70" fill="#ddf4ff" stroke="#57606a"/>
+<text x="58.0" y="96" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">02</text>
+<text x="58.0" y="119" text-anchor="middle" font-size="13" fill="#1f2328">start</text>
+<text x="58.0" y="55" text-anchor="middle" font-size="13" fill="#57606a">0</text>
+<rect x="96" y="65" width="76" height="70" fill="#ddf4ff" stroke="#57606a"/>
+<text x="134.0" y="96" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">21</text>
+<text x="134.0" y="119" text-anchor="middle" font-size="13" fill="#1f2328">start</text>
+<text x="134.0" y="55" text-anchor="middle" font-size="13" fill="#57606a">1</text>
+<rect x="172" y="65" width="76" height="70" fill="#fff8c5" stroke="#57606a"/>
+<text x="210.0" y="96" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">CMD</text>
+<text x="210.0" y="119" text-anchor="middle" font-size="13" fill="#1f2328">E0 to E4</text>
+<text x="210.0" y="55" text-anchor="middle" font-size="13" fill="#57606a">2</text>
+<rect x="248" y="65" width="304" height="70" fill="#dafbe1" stroke="#57606a"/>
+<text x="400.0" y="96" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">payload</text>
+<text x="400.0" y="119" text-anchor="middle" font-size="13" fill="#1f2328">9 bytes</text>
+<text x="400.0" y="55" text-anchor="middle" font-size="13" fill="#57606a">3 - 11</text>
+<rect x="552" y="65" width="106" height="70" fill="#fff8c5" stroke="#57606a"/>
+<text x="605.2" y="96" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">TAG</text>
+<text x="605.2" y="119" text-anchor="middle" font-size="13" fill="#1f2328">per command</text>
+<text x="605.2" y="55" text-anchor="middle" font-size="13" fill="#57606a">12</text>
+<rect x="658" y="65" width="99" height="70" fill="#ffebe9" stroke="#57606a"/>
+<text x="707.8" y="96" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">SUM</text>
+<text x="707.8" y="119" text-anchor="middle" font-size="13" fill="#1f2328">bytes 0-12</text>
+<text x="707.8" y="55" text-anchor="middle" font-size="13" fill="#57606a">13</text>
+<rect x="757" y="65" width="76" height="70" fill="#eaeef2" stroke="#57606a"/>
+<text x="795.1999999999999" y="96" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">0D</text>
+<text x="795.1999999999999" y="119" text-anchor="middle" font-size="13" fill="#1f2328">end</text>
+<text x="795.1999999999999" y="55" text-anchor="middle" font-size="13" fill="#57606a">14</text>
+<rect x="833" y="65" width="76" height="70" fill="#eaeef2" stroke="#57606a"/>
+<text x="871.1999999999999" y="96" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">0A</text>
+<text x="871.1999999999999" y="119" text-anchor="middle" font-size="13" fill="#1f2328">end</text>
+<text x="871.1999999999999" y="55" text-anchor="middle" font-size="13" fill="#57606a">15</text>
+
+</svg>

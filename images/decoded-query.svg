@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 295" width="930" height="295" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#1f2328" role="img" aria-label="Decoded first five bytes of a status query: 02 21 E3 00 00">
+<title>Decoded first five bytes of a status query: 02 21 E3 00 00</title>
+<rect width="930" height="295" fill="#fff"/>
+<text x="20" y="30" text-anchor="start" font-size="16" font-weight="600" fill="#1f2328">Start of a status query as seen on wire B: 9600 baud, 8N1, 104 µs per bit, least significant bit first</text>
+<text x="42" y="95" text-anchor="end" font-size="12" fill="#1f2328">high</text>
+<text x="42" y="175" text-anchor="end" font-size="12" fill="#1f2328">low</text>
+<rect x="50" y="60" width="170" height="185" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="58.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">S</text>
+<text x="75.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="92.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">1</text>
+<text x="109.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="126.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="143.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="160.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="177.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="194.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="211.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">P</text>
+<text x="135" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">02</text>
+<rect x="220" y="60" width="170" height="185" fill="#fff" stroke="#d0d7de"/>
+<text x="228.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">S</text>
+<text x="245.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">1</text>
+<text x="262.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="279.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="296.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="313.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="330.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">1</text>
+<text x="347.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="364.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="381.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">P</text>
+<text x="305" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">21</text>
+<rect x="390" y="60" width="170" height="185" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="398.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">S</text>
+<text x="415.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">1</text>
+<text x="432.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">1</text>
+<text x="449.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="466.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="483.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="500.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">1</text>
+<text x="517.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">1</text>
+<text x="534.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">1</text>
+<text x="551.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">P</text>
+<text x="475" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">E3</text>
+<rect x="560" y="60" width="170" height="185" fill="#fff" stroke="#d0d7de"/>
+<text x="568.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">S</text>
+<text x="585.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="602.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="619.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="636.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="653.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="670.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="687.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="704.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="721.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">P</text>
+<text x="645" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">00</text>
+<rect x="730" y="60" width="170" height="185" fill="#fff" stroke="#d0d7de"/>
+<text x="738.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">S</text>
+<text x="755.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="772.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="789.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="806.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="823.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="840.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="857.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="874.5" y="200" text-anchor="middle" font-size="13" fill="#1f2328">0</text>
+<text x="891.5" y="200" text-anchor="middle" font-size="13" fill="#8c959f">P</text>
+<text x="815" y="230" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">00</text>
+<path d="M46 170 H50 V90 H67 V90 H84 V170 H101 V90 H118 V90 H135 V90 H152 V90 H169 V90 H186 V90 H203 V170 H220 V90 H237 V170 H254 V90 H271 V90 H288 V90 H305 V90 H322 V170 H339 V90 H356 V90 H373 V170 H390 V90 H407 V170 H424 V170 H441 V90 H458 V90 H475 V90 H492 V170 H509 V170 H526 V170 H543 V170 H560 V90 H577 V90 H594 V90 H611 V90 H628 V90 H645 V90 H662 V90 H679 V90 H696 V90 H713 V170 H730 V90 H747 V90 H764 V90 H781 V90 H798 V90 H815 V90 H832 V90 H849 V90 H866 V90 H883 V170 H900" fill="none" stroke="#0969da" stroke-width="3"/>
+<text x="20" y="275" text-anchor="start" font-size="14" fill="#57606a">S = start bit, P = stop bit. Wire B is the inverted half of the pair, so a 0 is high and a 1 is low.</text>
+
+</svg>

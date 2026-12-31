@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 350" width="940" height="350" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#1f2328" role="img" aria-label="Pinout of the turntable socket and the cable plug">
+<title>Pinout of the turntable socket and the cable plug</title>
+<rect width="940" height="350" fill="#fff"/>
+<text x="230" y="34" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Socket on the turntable (J8)</text>
+<text x="230" y="58" text-anchor="middle" font-size="14" fill="#57606a">cut-off corners at the top</text>
+<path d="M130 125 l40 -45 h120 l40 45 v165 h-200 z" fill="#8c959f" stroke="#57606a" stroke-width="3"/>
+<path d="M145 131 l32 -36 h106 l32 36 v144 h-170 z" fill="#24292f"/>
+<rect x="175" y="152" width="110" height="68" rx="3" fill="#f6f8fa"/>
+<path d="M195 151 L130 136" stroke="#8c959f" stroke-width="3" fill="none"/>
+<rect x="195" y="145" width="24" height="12" fill="#e0a526" stroke="#7a5200"/>
+<text x="118" y="140" text-anchor="end" font-size="19" font-weight="600" fill="#1f2328">B</text>
+<text x="118" y="160" text-anchor="end" font-size="14" fill="#57606a">pin 2, white</text>
+<path d="M267 151 L330 136" stroke="#d92d20" stroke-width="3" fill="none"/>
+<rect x="243" y="145" width="24" height="12" fill="#e0a526" stroke="#7a5200"/>
+<text x="342" y="140" text-anchor="start" font-size="19" font-weight="600" fill="#1f2328">12 V</text>
+<text x="342" y="160" text-anchor="start" font-size="14" fill="#57606a">pin 1, red</text>
+<path d="M195 219 L130 231" stroke="#15803d" stroke-width="3" fill="none"/>
+<rect x="195" y="213" width="24" height="12" fill="#e0a526" stroke="#7a5200"/>
+<text x="118" y="235" text-anchor="end" font-size="19" font-weight="600" fill="#1f2328">A</text>
+<text x="118" y="255" text-anchor="end" font-size="14" fill="#57606a">pin 3, green</text>
+<path d="M267 219 L330 231" stroke="#1f2328" stroke-width="3" fill="none"/>
+<rect x="243" y="213" width="24" height="12" fill="#e0a526" stroke="#7a5200"/>
+<text x="342" y="235" text-anchor="start" font-size="19" font-weight="600" fill="#1f2328">GND</text>
+<text x="342" y="255" text-anchor="start" font-size="14" fill="#57606a">pin 4, black</text>
+<text x="710" y="34" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2328">Plug on the cable, looking at its end</text>
+<text x="710" y="58" text-anchor="middle" font-size="14" fill="#57606a">cut-off corners at the top</text>
+<path d="M610 125 l40 -45 h120 l40 45 v165 h-200 z" fill="#c9d1d9" stroke="#57606a" stroke-width="3"/>
+<path d="M625 131 l32 -36 h106 l32 36 v144 h-170 z" fill="#f6f8fa" stroke="#57606a"/>
+<rect x="660" y="160" width="100" height="55" fill="#24292f"/>
+<path d="M675 168 L610 136" stroke="#d92d20" stroke-width="3" fill="none"/>
+<rect x="675" y="162" width="24" height="12" fill="#e0a526" stroke="#7a5200"/>
+<text x="598" y="140" text-anchor="end" font-size="19" font-weight="600" fill="#1f2328">12 V</text>
+<text x="598" y="160" text-anchor="end" font-size="14" fill="#57606a">pin 1, red</text>
+<path d="M747 168 L810 136" stroke="#8c959f" stroke-width="3" fill="none"/>
+<rect x="723" y="162" width="24" height="12" fill="#e0a526" stroke="#7a5200"/>
+<text x="822" y="140" text-anchor="start" font-size="19" font-weight="600" fill="#1f2328">B</text>
+<text x="822" y="160" text-anchor="start" font-size="14" fill="#57606a">pin 2, white</text>
+<path d="M675 207 L610 231" stroke="#1f2328" stroke-width="3" fill="none"/>
+<rect x="675" y="201" width="24" height="12" fill="#e0a526" stroke="#7a5200"/>
+<text x="598" y="235" text-anchor="end" font-size="19" font-weight="600" fill="#1f2328">GND</text>
+<text x="598" y="255" text-anchor="end" font-size="14" fill="#57606a">pin 4, black</text>
+<path d="M747 207 L810 231" stroke="#15803d" stroke-width="3" fill="none"/>
+<rect x="723" y="201" width="24" height="12" fill="#e0a526" stroke="#7a5200"/>
+<text x="822" y="235" text-anchor="start" font-size="19" font-weight="600" fill="#1f2328">A</text>
+<text x="822" y="255" text-anchor="start" font-size="14" fill="#57606a">pin 3, green</text>
+<path d="M470 20V300" stroke="#d0d7de"/>
+<text x="470" y="332" text-anchor="middle" font-size="15" font-weight="600" fill="#d92d20">Shaped like USB-B, but it is not USB. It carries 12 V. Never plug this cable or the table into a computer.</text>
+
+</svg>

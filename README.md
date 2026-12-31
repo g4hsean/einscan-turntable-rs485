@@ -9,11 +9,14 @@ Control a Shining 3D EinScan-SP turntable directly from a PC with a cheap USB-to
 
 ## What you need
 
-- A USB-to-RS485 adapter with A, B and GND terminals. Tested: DSD TECH SH-U11 (FTDI chip).
+- A USB-to-RS485 adapter with A, B and GND terminals. Used here: **DSD TECH SH-U11**, USB-A with an FTDI FT232R chip ([Amazon.ca](https://www.amazon.ca/DSD-RS485-Converter-Compatible-Windows/dp/B07B416CPK)).
 - A 12 V DC supply. The scanner's own supply is 12 V, 3.33 A, centre-positive.
-- A USB A-to-B cable you can cut, and an inline 2 A fuse.
+- A USB A-to-B cable you can cut. Used here: **Amazon Basics USB-A to USB-B 2.0, 10 ft (3 m)**. Ours had the standard red, white, green and black wires.
+- An inline 2 A fuse.
 - A multimeter.
 - Python 3 and `pip install pyserial`.
+
+<img src="images/adapter-box.jpg" alt="Box of the DSD TECH SH-U11 USB to RS485/RS422 adapter" width="300">
 
 ## Pinout
 

@@ -30,7 +30,7 @@ Stop               02 21 E0 01 00 00 00 00 00 00 00 00 0A 0E 0D 0A
 
 ### Stopping
 
-`E2` looks like a stop command but is not one. A 30° move took 4.0 s with or without an `E2` sent after 1 s. A new move replaces the running one, so **a move of zero steps is the way to stop**: the table reported idle about 0.1 s later. A move ended this way is not added to the step counter.
+`E2` looks like a stop command but is not one. A 30° move took 4.0 s with or without an `E2` sent after 1 s. A new move replaces the running one, so **a move of zero steps is the way to stop**: the table reported idle about 0.1 s later, and we watched it stop partway through a 90° turn. A move ended this way is not added to the step counter.
 
 ### Steps and speed
 

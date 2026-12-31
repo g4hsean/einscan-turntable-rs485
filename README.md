@@ -78,7 +78,7 @@ One EinScan-SP table: board `S2-STPmotor_TMC-V1.0`, reported version `RT1726V1.2
 | Version and status | Works |
 | Full 360° turn at 2000 steps/s | Works, about 47 s |
 | Backward moves, and moves at 5000 steps/s | Work |
-| `stop` at 2000 and 5000 steps/s | Table reports idle within about 0.2 s |
+| `stop` at 2000 and 5000 steps/s | Works. Reports idle within about 0.2 s; also confirmed by eye at 2000 |
 | `zero` | Works |
 | Above 5000 steps/s | Not tested on the direct cable; 8500 worked through the scanner head |
 | `turntable_usb.py` in this form | Not tested. An earlier read-only version of its USB code, and the same move packets, worked |
